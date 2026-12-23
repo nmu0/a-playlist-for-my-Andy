@@ -1,0 +1,18 @@
+a playlist for you
+
+TO OPEN IT
+1. Unzip the folder first (double-click the zip). The songs won't play from inside the zip.
+2. Open index.html on a laptop, in an up-to-date browser (made and tested in Chrome). No internet needed.
+
+TO CHANGE THE WORDS
+Open playlist.js in any text editor. The title, the description and every song are in there.
+Save it and refresh the page.
+
+TO ADD A SONG
+Put the mp3 in the songs folder, then copy one of the song lines in playlist.js and change it.
+(New songs play fine, but their grooves and little bars won't follow the music.)
+
+TO CHANGE THE FONT
+It's the first line of :root in assets/style.css.
+
+Font: Departure Mono by Helena Zhang (SIL Open Font License).
